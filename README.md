@@ -1,2 +1,6 @@
 # testing
-practicing
+practicing....
+# teacher
+i am the teacher.
+# student
+u r the student.
